@@ -16,3 +16,22 @@ In this approach you are moving the gameobject by applying force to the physics 
 Vector3 movement = new Vector3(direction.x*movementSpeed, 0f, direction.y*movementSpeed);
 rb.AddForce(movement, ForceMode.Acceleration);
 ```
+
+# Raycasts
+## 2D RayCast
+
+## Ground Check
+The following function shoots a ray down from the transform and returns true if it collides with object.
+```csharp
+public bool GroundCheck()
+    {
+        RaycastHit hit;
+        if (Physics.Raycast(transform.position, Vector3.down, out hit, distToGround + 0.1f))
+        {
+            _slopeAngle = (Vector3.Angle(hit.normal, transform.forward) - 90);
+            //Debug.Log("Grounded on " + hit.transform.name + "\nSlope Angle: " + _slopeAngle.ToString("N0") + "°");
+            return true;
+        }
+        return false;
+    }
+```
