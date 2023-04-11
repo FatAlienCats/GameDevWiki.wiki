@@ -1,0 +1,17 @@
+# Controller Input
+
+
+# Mouse Input
+## Converting Mouse to worldspace 
+### 2D
+```csharp
+ public static Vector2 GetMouseToWorld2DPosition()
+        {
+            Vector3 mousePos = Input.mousePosition;
+            mousePos.z = Camera.main.nearClipPlane;
+            Vector3 Worldpos = Camera.main.ScreenToWorldPoint(mousePos);
+            Vector2 Worldpos2D = new Vector2(Worldpos.x, Worldpos.y);
+            return Worldpos2D;
+        }
+```
+### 3D
