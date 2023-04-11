@@ -14,9 +14,21 @@ void Movement3D(vector3 direction, float movementSpeed)
 In this approach you are moving the gameobject by applying force to the physics object. This allows for unitys collision system to calculate even at very high speeds. 
 ```csharp
 Vector3 movement = new Vector3(direction.x*movementSpeed, 0f, direction.y*movementSpeed);
-rb.AddForce(movement, ForceMode.Acceleration);
+rigidBody.AddForce(movement, ForceMode.Acceleration);
 ```
-
+There are several modes for adding for the an object
+```csharp
+rigidBody.AddForce(force, ForceMode.Impulse);
+rigidBody.AddForce(force, ForceMode.Acceleration);
+rigidBody.AddForce(force, ForceMode.Force);
+rigidBody.AddForce(force, ForceMode.VelocityChange);
+```
+``
+### Jump 2D
+```csharp
+Vector2 force = new Vector2(0, jumpPower);
+rigidBody.AddForce(force, ForceMode.Impulse);
+```
 # Raycasts
 ## 2D RayCast
 
