@@ -6,37 +6,41 @@ Private Variables -> _camelCase -> eg private var _anotherVariable;
 
 Local Variable -> camelCase -> eg: var anotherVariable=0;
 ```
-
-# Events
-```csharp
+# Variable Types
+## Custom Events
+Events aren't variables but like variables they are created at the top of the class. They allow you to invoke functions from other gameObjects at particular times during your script. Unlike referencing in an object directly, events allow you to have multiple different calls happen on the same invoke call.```csharp
 // Need to be referencing unitys event system at top
 using UnityEngine.Events;
 
 // Standard Unity Events
 public UnityEvent jumpEvent; // Allows you to call a function but not pass any dynamic data
 
-// Adding a new custom event system requires you to create a new custom class, this can be done in a script or as a separate class.
+// Adding a new custom event system requires you to create a new custom class,
+// this can be done in a script or as a separate class.
 [System.Serializable] // stores the class below as a assesable class
 public class Vector2Event:  UnityEvent<Vector2> {}  // Creates custom class
 public Vector2Event MovementEvent;  // Creates new variable of custom class
 ```
-# Range Slider
-```csharp
-[Range(1.0f, 100.0f)]  // makes the variable below it a range slider.
-public float movementSpeed;
-```
-# Enum
+
+## Enum
 ```csharp
 enum forceMode { force, acceleration, impulse, velocityChange };
 [SerializeField]
 forceMode _forceMode;
 ```
-# Headers
+
+# Unity Editor Variable Organisation
+## Headers
 ```csharp
 [Header("Title")]
 // variables under header
 ```
-# Tooltips
+## Range Slider
+```csharp
+[Range(1.0f, 100.0f)]  // makes the variable below it a range slider.
+public float movementSpeed;
+```
+## Tooltips
 ```csharp
 [Tooltip("Health value between 0 and 100.")]
 int health = 0;
