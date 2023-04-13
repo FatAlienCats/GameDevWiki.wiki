@@ -9,4 +9,6 @@ The image below provides an example from 2019, it shows the number of games rele
 
 In this example 2D platformers are in over supply and low demand, this is a genre you should avoid if your goal is to make money. On the other hand Roguelike deckbuilders are in low supply but high demand meaning there is a higher chance that your game will make some money.
 
+![image](https://user-images.githubusercontent.com/125419033/231839812-2428ced1-37ce-4f5d-902d-0170162369e6.png)
+
 Image and info from : [https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/](https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/)
