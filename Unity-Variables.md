@@ -52,3 +52,9 @@ Useful if you need a variable to be accessable to other classes but don't want i
 [HideInInspector]
 public AudioSource source;
 ``
+## Serialize Field
+Shows a hidden variable in the inspector.
+```csharp
+[SerializeField]
+private GameObject _mouseCursor;
+```
