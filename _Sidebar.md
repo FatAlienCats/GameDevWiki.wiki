@@ -4,7 +4,7 @@
 * [What makes a hit indie game?]([Game-Design]What-makes-a-hit-game)
 * [Choosing a game engine]
 * [Hooks]
-* [Genres]
+* [Genres]([Game-Design]Picking-a-Genre)
 *
 
 ***
