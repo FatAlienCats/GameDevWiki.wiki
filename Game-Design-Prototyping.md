@@ -1,11 +1,11 @@
 
-# Wind surfer Game = Flying game
+
 ## Breif Description 
 Prototyping is the first and most important aspect of game design. 
 
 There are many different approaches to prototyping but the most important aspect is speed. Prototypes are not meant to take larger amounts of time to complete, they are fast, rough and are designed around answering a question proposed by the game designer. This question(or questions) should be clearly layed out by the developer before any coding begins. 
 
-## Examples
+## Examples: Wind surfer game = Flying game
 For example I am currently working on a prototype focused around a wind surfing mechanic and the questions I am seeking to answer are as follows:
 
 Is it fun to move around using the mechanics of a wind surfer? 
