@@ -29,6 +29,28 @@ enum forceMode { force, acceleration, impulse, velocityChange };
 [SerializeField]
 forceMode _forceMode;
 ```
+## Custom Variables
+In unity you can create custom classes that allow you to store more complex data sets. In the example below we have made a custom class to handle the data for each audio clip used in the game.
+```csharp
+[System.Serializable]
+public class Sound
+{
+    public string name;
+    public AudioMixerGroup mixerGroup;
+    public AudioClip clip;
+    [Range(0f, 1f)]
+    public float volume;
+    [Range(.1f, 3f)]
+    public float pitch = 1f;
+    public bool loop;
+    public bool theme = false;
+    public float transitionTime = 1f;
+
+    [HideInInspector]
+    public AudioSource source;
+
+}
+```
 
 # Unity Editor Variable Organisation
 ## Headers
