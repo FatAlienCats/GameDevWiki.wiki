@@ -46,7 +46,7 @@ public float movementSpeed;
 [Tooltip("Health value between 0 and 100.")]
 int health = 0;
 ```
-##Hide in inspector
+## Hide in inspector
 Useful if you need a variable to be accessable to other classes but don't want it visible in inspector.
 ```csharp
 [HideInInspector]
