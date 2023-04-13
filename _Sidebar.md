@@ -1,6 +1,6 @@
 # Contents
 ## Game Design
-* [Prototypes] 
+* [Prototypes](Game-Design-Prototyping)
 * [What makes a hit indie game?]
 * [Choosing a game engine]
 * [Hooks]
