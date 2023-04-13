@@ -35,3 +35,14 @@ Custom Class Sound used to store data in Array
 
     }
 ```
+## Mod to Loop Collections
+Neat little solution to allow for interation over whole array without error once it gets past errors length.
+```csharp
+private AudioSource _source;
+
+private AudioClip[] _clips;
+
+private int _clipIndex;
+
+_source.clip = _clips[_clipIndex++ % _clips.Length] // loops back to 0 once it reaches the end
+```
