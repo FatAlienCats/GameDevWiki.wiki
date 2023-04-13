@@ -16,31 +16,31 @@ public void Play(string name)
 
             }
 
-            if (s.theme)
+           
+            s.source.volume = s.volume;
+            s.source.Play();
 
-            {
-
-                Stop(currentTheme);
-
-                currentTheme = s.name;
-
-                s.source.volume = 0; // set to zero for transition
-
-                s.source.Play();
-
-                StartCoroutine(Fade(s.source, 0, s.volume, s.transitionTime));//fade in
-
-            }
-
-            else
-
-            {
-
-                s.source.volume = s.volume;
-
-                s.source.Play();
-
-            }
-
+     
         }
+```
+Custom Class Sound used to store data in Array
+```csharp 
+[System.Serializable]
+    public class Sound
+    {
+        public string name;
+        public AudioMixerGroup mixerGroup;
+        public AudioClip clip;
+        [Range(0f, 1f)]
+        public float volume;
+        [Range(.1f, 3f)]
+        public float pitch = 1f;
+        public bool loop;
+        public bool theme = false;
+        public float transitionTime = 1f;
+
+        [HideInInspector]
+        public AudioSource source;
+
+    }
 ```
