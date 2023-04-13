@@ -36,7 +36,8 @@ Custom Class Sound used to store data in Array
     }
 ```
 ## Mod to Loop Collections
-Neat little solution to allow for interation over whole array without error once it gets past errors length.
+Neat little solution to allow for interation over whole array without error once it gets past errors length. This is not the best example
+of how to use it but it does show the syntax which is the important part
 ```csharp
 private AudioSource _source;
 
