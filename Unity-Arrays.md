@@ -1,26 +1,15 @@
 Arrays are great ways to store data
 ```csharp
 public void Play(string name)
-
         {
-
             Sound s = Array.Find(sounds, sound => sound.name == name);
-
             if (s == null)
-
             {
-
                 Debug.LogWarning("Sound: " + name + " not found!");
-
                 return;
-
             }
-
-           
             s.source.volume = s.volume;
-            s.source.Play();
-
-     
+            s.source.Play()
         }
 ```
 Custom Class Sound used to store data in Array
