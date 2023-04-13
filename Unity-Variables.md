@@ -51,7 +51,7 @@ Useful if you need a variable to be accessable to other classes but don't want i
 ```csharp
 [HideInInspector]
 public AudioSource source;
-``
+```
 ## Serialize Field
 Shows a hidden variable in the inspector.
 ```csharp
