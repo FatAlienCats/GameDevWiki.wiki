@@ -1,7 +1,7 @@
 # Contents
 ## Game Design
-* [Prototypes](Game-Design-Prototyping)
-* [What makes a hit indie game?]
+* [Prototypes](GameDesign-Prototyping)
+* [What makes a hit indie game?](GameDesign-What-makes-a-hit-game?)
 * [Choosing a game engine]
 * [Hooks]
 * [Genres]
