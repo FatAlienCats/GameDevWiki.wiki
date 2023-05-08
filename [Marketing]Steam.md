@@ -11,6 +11,7 @@ Steam is an online PC game marketplace, created by Value as a way for people to 
 2. Your Store page is the most important aspect of your steam marketing campaign. 
 3. Next Fests are super important but make sure you enter the last one possible before release as you only get one. 
 4. Wishlists are the key to the algorithm blessing you with views and key front page coverage
+5. Make sure you create a steam creators page, this is your developer page. People who follow you here will receive an email with every game you release, not just the ones they have wishlisted.
 
 
 
