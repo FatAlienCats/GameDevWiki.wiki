@@ -14,7 +14,14 @@ Steam is an online PC game marketplace, created by Value as a way for people to 
 5. Make sure you create a steam creators page, this is your developer page. People who follow you here will receive an email with every game you release, not just the ones they have wishlisted.
 
 ## 1. Don't just release a game on steam and hope for the best.
-If you are thinking about releasing a game on Steam research the market first. What types of game do well on steam? What does the average steam player have on hand to play games with? 
+If you are thinking about releasing a game on Steam, research the market first. What types of games do well on steam? What does the average steam player have on hand to play games with?
+There are some really common pitfalls when it comes to releasing games on steam. The first is that steam players like any group of players have preferences for which game genres they prefer. It is important to recognise this as Chris Zukowski says in his blog: The moment you say “We are going to make a game that is a <genre> with <art-style> graphics” and commit to developing that game you have made about 90% of your marketing decisions for your game.
+If you are planning on making a game for steam read these articles:
+
+[Genres Steam Shoppers Love](https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/)
+
+[More evidence](https://howtomarketagame.com/2022/05/30/more-evidence-of-which-genres-steam-shoppers-love-to-play/)
+
 
 # Marketing unsorted
 
