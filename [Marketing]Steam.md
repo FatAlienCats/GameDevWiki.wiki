@@ -22,6 +22,12 @@ If you are planning on making a game for steam read these articles:
 
 [More evidence](https://howtomarketagame.com/2022/05/30/more-evidence-of-which-genres-steam-shoppers-love-to-play/)
 
+# Steam Store Graphical Asset Templates
+
+[Store Asset Templates](https://partner.steamgames.com/doc/store/assets/standard)
+[Community Asset Templates](https://partner.steamgames.com/doc/store/assets/community)
+[Library Asset Templates](https://partner.steamgames.com/doc/store/assets/libraryassets)
+[Events Asset Templates](https://partner.steamgames.com/doc/store/assets/eventassets)
 
 # Marketing unsorted
 
