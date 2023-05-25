@@ -25,8 +25,11 @@ If you are planning on making a game for steam read these articles:
 # Steam Store Graphical Asset Templates
 
 [Store Asset Templates](https://partner.steamgames.com/doc/store/assets/standard)
+
 [Community Asset Templates](https://partner.steamgames.com/doc/store/assets/community)
+
 [Library Asset Templates](https://partner.steamgames.com/doc/store/assets/libraryassets)
+
 [Events Asset Templates](https://partner.steamgames.com/doc/store/assets/eventassets)
 
 # Marketing unsorted
