@@ -23,6 +23,7 @@ If you are planning on making a game for steam read these articles:
 [More evidence](https://howtomarketagame.com/2022/05/30/more-evidence-of-which-genres-steam-shoppers-love-to-play/)
 
 # Steam Store Graphical Asset Templates
+Steam has a bunch of assets you need to make before you can create a store page of it website. These assets are a bit of a pain due to the number and variety of them but I recommend just creating a 4k master file in photoshop and doing your main design. Then importing the templates as layers and adjusting the various components to fit the different sizes.
 
 [Store Asset Templates](https://partner.steamgames.com/doc/store/assets/standard)
 
