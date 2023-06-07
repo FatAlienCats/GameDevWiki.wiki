@@ -21,6 +21,13 @@ If you are planning on making a game for steam read these articles:
 [Genres Steam Shoppers Love](https://howtomarketagame.com/2022/04/18/what-genres-are-popular-on-steam-in-2022/)
 
 [More evidence](https://howtomarketagame.com/2022/05/30/more-evidence-of-which-genres-steam-shoppers-love-to-play/)
+# Questions your Steam page needs to Answer
+1. Is this game pretty? (screenshots)
+2. Is this game high quality? (Capsules)
+3. What is the genre and would I like it(difficult, setting)?(Short Description)
+4. How is the game played (turn based, dialogue choices etc)(Short Description)
+5. Is this game being updated?
+6. What is the high concept? Is this game unique(the hook)? (Short Description)
 
 # Steam Store Graphical Asset Templates
 Steam has a bunch of assets you need to make before you can create a store page of it website. These assets are a bit of a pain due to the number and variety of them but I recommend just creating a 4k master file in photoshop and doing your main design. Then importing the templates as layers and adjusting the various components to fit the different sizes.
