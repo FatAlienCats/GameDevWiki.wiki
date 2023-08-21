@@ -5,11 +5,11 @@
 * [Choosing a game engine]
 * [Hooks]
 * [Genres]([Game-Design]Picking-a-Genre)
-* [Marketing]([Game-Design]Marketing)
 * [General Resources]([Game-Design]-General-Resources)
 
 ***
 ## Marketing
+* [Marketing]([Game-Design]Marketing)
 * [Steam]([Marketing]Steam)
 * [TikTok]([Marketing]TikTok)
 * [Email]([Marketing]Email)
