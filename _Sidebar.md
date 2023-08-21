@@ -12,6 +12,7 @@
 ## Marketing
 * [Steam]([Marketing]Steam)
 * [TikTok]([Marketing]TikTok)
+* [Email]([Marketing]Email)
 ***
 
 ## Unity Engine C#
