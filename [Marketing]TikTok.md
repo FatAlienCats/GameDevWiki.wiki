@@ -9,3 +9,8 @@ Notes:
 * Be the friend in the pocket
 * You should use the personal account not business, aim to get to 1000 followers and then you will be able to add a link to your bio.
 * Make sure to use music from the App, TikTok prefers this and it helps with visablity.
+* Use 16:9 ratio with Sequence in Square Pixel format.
+* make it loopable by fading back into first shot
+* You have 10-15 secs tops.
+* If you stop speaking they stop watching
+
