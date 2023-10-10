@@ -47,3 +47,7 @@ public bool GroundCheck()
         return false;
     }
 ```
+# Triggers
+Triggers in Unity need the following to work:
+1. Both object with trigger collider and other collder need to have a collider
+2. The none trigger object needs to have a rigid body set to kinematic or Dynamic
