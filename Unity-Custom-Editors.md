@@ -1,1 +1,0 @@
-Info on how to use and create custom editors in Unity
