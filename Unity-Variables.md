@@ -22,6 +22,10 @@ public UnityEvent jumpEvent; // Allows you to call a function but not pass any d
 public class Vector2Event:  UnityEvent<Vector2> {}  // Creates custom class
 public Vector2Event MovementEvent;  // Creates new variable of custom class
 ```
+invoke a method by its name
+```
+Invoke(nameof(MyMethod),0)
+```
 
 ## Enum
 ```csharp
