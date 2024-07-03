@@ -1,3 +1,6 @@
+# Logic to use in C#
+
+## Switch Statements
 ```
 public void ChangeSelectionMode(SelectionModes selectionMode)
     {
