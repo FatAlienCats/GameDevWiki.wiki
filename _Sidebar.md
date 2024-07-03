@@ -22,6 +22,7 @@
 * [Functions](Unity-Functions)
 * [Optimisation](Unity-Optimisation)
 * [Arrays](Unity-Arrays)
+* [Logic](Unity-Logic)
 * [Resouces](Unity-Resources)
 * [Editor](Unity-Custom-Editor)
 * [Particles](Unity-Particles)
