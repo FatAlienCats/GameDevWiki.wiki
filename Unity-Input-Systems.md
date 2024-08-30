@@ -1,4 +1,6 @@
 # Controller Input
+Controller Guide Rewired
+Rewired Documentation: https://guavaman.com/projects/rewired/docs/Documentation.html
 
 
 # Mouse Input
