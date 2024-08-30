@@ -1,10 +1,28 @@
 # Naming conventions
 ```csharp
-Public Variables -> Captials eg -> public var AnotherVariable;
 
-Private Variables -> _camelCase -> eg private var _anotherVariable;
+**Generic Variable **| camelCase |
 
-Local Variable -> camelCase -> eg: var anotherVariable=0;
+**Generic Functions()** | PascalCase() |
+
+**Constant Variables **| ALL_CAPS |
+
+**boolean Variables **| bIsQuestion | Add the prefix of b to boolean variables, naming on booleans should ask questions.
+
+**Boolean Functions **| HasHitBuildLimit() | Use standard PascalCase for bool function avoiding prefix, but still ask a question.
+
+**Callback Functions / Delegates **| OnNounVerb() | Use the prefix On. Try to explain when/what it will be used for.
+
+**Manager Classes** | ClassNameManager | End with the Manager Prefix.
+
+**Primary GameObject / Monobehaviour Classes** | ClassNameActor | Taking a page from Unreal Engine. If the Class is going to be the primary script on a gameObject and it’s not a Manager. Use the Actor Prefix at the end.
+
+**Data Classes **| ClassNameData / ClassNameDatabase | These classes should not extend Monobehavior, should purely be a data class or perhaps ScriptableObject in the case of databases
+
+**Interfaces **| IClassInterface | Another Example: IInteractiveInterface
+
+**UI **| ClassNameUI | A class that builds and/or updates UI Visuals
+
 ```
 # Variable Types
 ## Custom Events
@@ -84,28 +102,7 @@ Shows a hidden variable in the inspector.
 [SerializeField]
 private GameObject _mouseCursor;
 ```
-
-
-Generic Variable | camelCase |
-Generic Functions() | PascalCase() |
-
-Constant Variables | ALL_CAPS |
-
-boolean Variables | bIsQuestion | Add the prefix of b to boolean variables, naming on booleans should ask questions.
-
-Boolean Functions | HasHitBuildLimit() | Use standard PascalCase for bool function avoiding prefix, but still ask a question.
-
-Callback Functions / Delegates | OnNounVerb() | Use the prefix On. Try to explain when/what it will be used for.
-
-Manager Classes | ClassNameManager | End with the Manager Prefix.
-
-Primary GameObject / Monobehaviour Classes | ClassNameActor | Taking a page from Unreal Engine. If the Class is going to be the primary script on a gameObject and it’s not a Manager. Use the Actor Prefix at the end.
-
-Data Classes | ClassNameData / ClassNameDatabase | These classes should not extend Monobehavior, should purely be a data class or perhaps ScriptableObject in the case of databases
-
-Interfaces | IClassInterface | Another Example: IInteractiveInterface
-
-UI | ClassNameUI | A class that builds and/or updates UI Visuals
+## Proper single line If Statement
 ```
 if(condition) Function(withextremelylongparameterclausehere, andAnotheronehere); //Wrong
 vs 
