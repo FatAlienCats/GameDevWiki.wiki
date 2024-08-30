@@ -1,26 +1,26 @@
 # Naming conventions
 
-**Generic Variable **| camelCase |
+**Generic Variable**| camelCase |
 
 **Generic Functions()** | PascalCase() |
 
-**Constant Variables **| ALL_CAPS |
+**Constant Variables**| ALL_CAPS |
 
-**boolean Variables **| bIsQuestion | Add the prefix of b to boolean variables, naming on booleans should ask questions.
+**boolean Variables**| bIsQuestion | Add the prefix of b to boolean variables, naming on booleans should ask questions.
 
-**Boolean Functions **| HasHitBuildLimit() | Use standard PascalCase for bool function avoiding prefix, but still ask a question.
+**Boolean Functions**| HasHitBuildLimit() | Use standard PascalCase for bool function avoiding prefix, but still ask a question.
 
-**Callback Functions / Delegates **| OnNounVerb() | Use the prefix On. Try to explain when/what it will be used for.
+**Callback Functions / Delegates**| OnNounVerb() | Use the prefix On. Try to explain when/what it will be used for.
 
 **Manager Classes** | ClassNameManager | End with the Manager Prefix.
 
 **Primary GameObject / Monobehaviour Classes** | ClassNameActor | Taking a page from Unreal Engine. If the Class is going to be the primary script on a gameObject and it’s not a Manager. Use the Actor Prefix at the end.
 
-**Data Classes **| ClassNameData / ClassNameDatabase | These classes should not extend Monobehavior, should purely be a data class or perhaps ScriptableObject in the case of databases
+**Data Classes**| ClassNameData / ClassNameDatabase | These classes should not extend Monobehavior, should purely be a data class or perhaps ScriptableObject in the case of databases
 
-**Interfaces **| IClassInterface | Another Example: IInteractiveInterface
+**Interfaces**| IClassInterface | Another Example: IInteractiveInterface
 
-**UI **| ClassNameUI | A class that builds and/or updates UI Visuals
+**UI**| ClassNameUI | A class that builds and/or updates UI Visuals
 
 
 # Variable Types
