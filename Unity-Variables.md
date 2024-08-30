@@ -85,11 +85,7 @@ Shows a hidden variable in the inspector.
 private GameObject _mouseCursor;
 ```
 
-<html>
-<body>
-<!--StartFragment--><div class="ql-block" data-block-id="block-af7f8442-c3a4-4577-a4d3-3da8c47a401e"></div><div class="ql-block" data-block-id="block-59571cd2-6764-4e04-82cb-a63d6e725647" style="direction: ltr;"><strong><a class="ql-link" href="https://www.linkedin.com/pulse/c-coding-best-practices-conventions-examples-luca-la-malfa" rel="noopener noreferrer" target="_blank">https://www.linkedin.com/pulse/c-coding-best-practices-conventions-examples-luca-la-malfa</a></strong></div><div class="ql-block" data-block-id="block-df477f85-89f1-4daa-93cb-43ce08ff7ee5" style="direction: ltr;">Below is my own recommendation when dealing with Unity specifics</div><div class="clickup-table-view clickup-table-view_wide" contenteditable="false" style="width: 1271px;">
-Type | Style | Comments
--- | -- | --
+
 Generic Variable | camelCase |  
 Generic Functions() | PascalCase() |  
 Constant Variables | ALL_CAPS |  
@@ -102,7 +98,6 @@ Data Classes | ClassNameData / ClassNameDatabase | These classes should not exte
 Interfaces | IClassInterface | Another Example: IInteractiveInterface
 UI | ClassNameUI | A class that builds and/or updates UI Visuals
 
-</div><div class="ql-block" data-block-id="block-2ddd9c8e-9ae6-4fb7-9930-d80f29dfe04a">Please change any single line if statements to two lines. </div><pre>
  if(condition) Function(withextremelylongparameterclausehere, andAnotheronehere); //Wrong
  vs 
  if(condition)
