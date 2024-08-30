@@ -1,5 +1,4 @@
 # Naming conventions
-```csharp
 
 **Generic Variable **| camelCase |
 
@@ -23,7 +22,7 @@
 
 **UI **| ClassNameUI | A class that builds and/or updates UI Visuals
 
-```
+
 # Variable Types
 ## Custom Events
 Events aren't variables but like variables they are created at the top of the class. They allow you to invoke functions from other gameObjects at particular times during your script. Unlike referencing in an object directly, events allow you to have multiple different calls happen on the same invoke call.
