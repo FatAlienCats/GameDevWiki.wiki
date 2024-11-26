@@ -28,4 +28,4 @@
 * [Particles](Unity-Particles)
 * [Referencing Scripts](Unity-Referencing-other-scripts)
 * [UI](Unity-UI)
-* [Debug](Debug)
+* [Debug](Unity-Debug)
