@@ -1,9 +1,9 @@
 # Debugging C# Code
 
 ```
-Debug.Log($" Assigning instance: {_instance.name} : from resource load");
-Debug.LogWarning($" Assigning instance: {_instance.name} : from resource load");
-Debug.LogError($" Assigning instance: {_instance.name} : from resource load");
+Debug.Log($" Assigning instance: {_instance.name} : from resource load"); // Used for general feedback and testing.
+Debug.LogWarning($" Assigning instance: {_instance.name} : from resource load"); // For use if something is wrong but game can still run.
+Debug.LogError($" Assigning instance: {_instance.name} : from resource load"); // For use if something is wrong and need to stop the game building.
 
 ```
 
