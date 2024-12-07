@@ -24,8 +24,14 @@ Properties
 
 `
 ## Add a connection in CGPROGRAM
+This allows them to be used in the shader code
 `
+Pass
+{
+     CGPROGRAM
+     // add connection variables here make variables available in CG/Hsls
      sampler2D _MainTex;
      float4 _MainTex_ST;
      float4 _Color;
+}
 `
