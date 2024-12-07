@@ -35,3 +35,19 @@ Pass
      float4 _Color;
 }
 ```
+
+## Toggles
+page 53
+```
+half4 frag (v2f i) : SV_Target
+            {
+                half4 col = tex2D(_MainTex, i.uv);
+                // generate condition
+                #if _ENABLE_ON
+                    return col;
+                #else
+                    return col * _Color;
+                #endif
+            }
+
+```
