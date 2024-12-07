@@ -1,6 +1,6 @@
 # Shader Properties
 ## Declare them for ShaderLab:
-`
+```
 Properties
     {
         //Syntax for properties -> PropertyName ("display name", type) = defaultValue.
@@ -22,7 +22,7 @@ Properties
         [Toggle] _Enable ("Enable ?", Float) = 0
     }
 
-`
+```
 ## Add a connection in CGPROGRAM
 This allows them to be used in the shader code
 ```
