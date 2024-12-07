@@ -25,7 +25,7 @@ Properties
 `
 ## Add a connection in CGPROGRAM
 This allows them to be used in the shader code
-`
+```
 Pass
 {
      CGPROGRAM
@@ -34,4 +34,4 @@ Pass
      float4 _MainTex_ST;
      float4 _Color;
 }
-`
+```
