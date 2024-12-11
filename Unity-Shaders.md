@@ -131,4 +131,9 @@ Tags
     "TagName2"="TagValue2"
 }
 ```
-
+# Replacing Shaders
+You can replace shaders at run time with other shaders provided thay have the same RenderType
+```
+GetComponent<Camera>().SetReplacementShader(
+            m_replacementShader, "RenderType");
+```
