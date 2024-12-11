@@ -37,7 +37,10 @@ Pass
 ```
 
 ## Toggles
-page 53
+`[Toggle] _PropertyName ("Display Name", Float) = 0`
+
+Called in a function like so...
+`[Toggle] _Enable ("Enable ?", Float) = 0`
 ```
 half4 frag (v2f i) : SV_Target
             {
