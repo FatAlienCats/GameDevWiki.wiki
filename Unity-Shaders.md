@@ -120,3 +120,15 @@ EG
 [Header(Specular properties)]
 
 ```
+#3.1.3. ShaderLab SubShader.
+SubShader is where alot of the calculations are performed.
+A shader can have multiple SubShaders to allow for different hardware capabilities
+##3.1.4. SubShader Tags.
+```
+Tags
+{
+    "TagName1"="TagValue1"
+    "TagName2"="TagValue2"
+}
+```
+
