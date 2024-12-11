@@ -105,3 +105,18 @@ SubShader
 ```
 [IntRange] _PropertyName ("Display name", Range (0, 255)) = 100
 ```
+
+##3.1.2. MPD Space and Header.
+Headers and space can be used to make UI clearer
+```
+_PropertyName01 ("Display name", Float ) = 0
+// add space
+[Space(10)]
+_PropertyName02 ("Display name", Float ) = 0
+```
+EG
+```
+[Space(20)]
+[Header(Specular properties)]
+
+```
