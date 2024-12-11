@@ -137,3 +137,56 @@ You can replace shaders at run time with other shaders provided thay have the sa
 GetComponent<Camera>().SetReplacementShader(
             m_replacementShader, "RenderType");
 ```
+## SubShader Blending
+Default is set to off but turned on you can blend two different pixels together.
+```
+Blend [SourceFactor] [DestinationFactor]
+```
+Blend Equation:
+B = SrcFactor * SrcValue [OP] DstFactor * DstValue.
+* SrcValue (Source Value), which has been processed in the Fragment Shader Stage, corresponds
+to the pixel’s RGB color output.
+* DstValue (Destination Value) corresponds to the RGB color that has been written in the
+* Destination Buffer, better known as Render Target (SV_Target).
+* SrcFactor (Source Factor) and DstFactor (Destination Factor)
+
+Some factors that you can find in the Unity documentation are:
+*  Off, disables Blending options.
+*  One, (1, 1, 1).
+*  Zero, (0, 0, 0).
+*  SrcColor equals the RGB values of the SrcValue.
+*  SrcAlpha equals the Alpha value of the SrcValue.
+*  OneMinusSrcColor, 1 minus the RGB values of the SrcValue (1 - R, 1 - G, 1 - B).
+*  OneMinusSrcAlpha, 1 minus the Alpha of SrcValue (1 - A, 1 - A, 1- A).
+*  DstColor equals the RGB values of the DstValue.
+*  DstAlpha equals the Alpha value of the DstValue.
+*  OneMinusDstColor, 1 minus the RGB values of the DstValue (1 - R, 1 - G, 1 - B).
+*  OneMinusDstAlpha, 1 minus the Alpha of the DstValue (1 - A, 1 - A, 1- A).
+
+To use: 
+```SubShader
+Tags { "Queue"="Transparent" "RenderType"="Transparent" }
+Blend SrcAlpha OneMinusSrcAlpha
+```
+The most common types of blending are the following:
+*  Blend SrcAlpha OneMinusSrcAlpha Common transparent blending
+*  Blend One One Additive blending color
+*  Blend OneMinusDstColor One Mild additive blending color
+*  Blend DstColor Zero Multiplicative blending color
+*  Blend DstColor SrcColor Multiplicative blending x2
+*  Blend SrcColor One Blending overlay
+*  Blend OneMinusSrcColor One Soft light blending
+*  Blend Zero OneMinusSrcColor Negative color blending
+##Blending from inspector
+```
+[Enum(UnityEngine.Rendering.BlendMode)]
+_SrcBlend ("Source Factor", Float) = 1
+[Enum(UnityEngine.Rendering.BlendMode)]
+_DstBlend ("Destination Factor", Float) = 1
+```
+```
+Tags { "Queue"="Transparent" "RenderType"="Transparent" }
+Blend [_SrcBlend] [_DstBlend]
+```
+##3.1.8. SubShader AlphaToMask.
+page 77
