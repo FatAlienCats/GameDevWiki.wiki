@@ -62,33 +62,46 @@ _PropertyName ("Display name", Float) = 0
 ```
 EG
 ```
-Shader "InspectorPath/ShaderName"
-{
 Properties
 {
 // declare drawer Toggle
 [KeywordEnum(Off, Red, Blue)]
 _Options ("Color Options", Float) = 0
-}
+
 SubShader
-{
-Pass
-{
-CGPROGRAM
-...
 // declare pragma and conditions
 #pragma multi_compile _OPTIONS_OFF _OPTIONS_RED _OPTIONS_BLUE
 ...
 half4 frag (v2f i) : SV_Target
+            {
+                half4 col = tex2D(_MainTex, i.uv);
+                // generate conditions
+                #if _OPTIONS_OFF
+                    return col;
+                #elif _OPTIONS_RED
+                    return col * float4(1, 0, 0, 1);
+                #elif _OPTIONS_BLUE
+                    return col * float4(0, 0, 1, 1);
+                #endif
+            }
+```
+##MPD Enum.
+```
+[Enum(valor, id_00, valor, id_01, etc ... )]
+_PropertyName ("Display Name", Float) = 0
+```
+EG
+```
+SubShader
 {
-half4 col = tex2D(_MainTex, i.uv);
-// generate conditions
-#if _OPTIONS_OFF
-return col;
-#elif _OPTIONS_RED
-return col * float4(1, 0, 0, 1);
-#elif _OPTIONS_BLUE
-return col * float4(0, 0, 1, 1);
-#endif
-}
+    // pass the property to the command
+    Cull [_Face]
+```
+##3.1.1. MPD PowerSlider and IntRange.
+```
+[PowerSlider(3.0)] _PropertyName ("Display name", Range (0.01, 1)) = 0.08
+```
+
+```
+[IntRange] _PropertyName ("Display name", Range (0, 255)) = 100
 ```
