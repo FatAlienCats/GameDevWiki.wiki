@@ -59,5 +59,8 @@ List < string > myList = new List < string > () {
 
       // finding index
       int index = myList.FindIndex(a => a.Contains("Tennis"));
+
+//Find index of custom class in list
+selectRoomSizeDRP.value = roomSizes.FindIndex(a => a == roomData.roomSizeVariable);
 ```
 
