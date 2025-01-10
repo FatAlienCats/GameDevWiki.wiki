@@ -47,3 +47,17 @@ private int _clipIndex;
 
 _source.clip = _clips[_clipIndex++ % _clips.Length] // loops back to 0 once it reaches the end
 ```
+
+# Lists
+## Finding index of item in list;
+```
+List < string > myList = new List < string > () {
+         "Football",
+         "Soccer",
+         "Tennis",
+      };
+
+      // finding index
+      int index = myList.FindIndex(a => a.Contains("Tennis"));
+```
+
