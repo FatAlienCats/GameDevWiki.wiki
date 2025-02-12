@@ -2,4 +2,4 @@
 
 * [Linear Algebra C#](https://www.habrador.com/tutorials/math/5-line-line-intersection/)
 
-* [Area of A triangle] (https://blackpawn.com/texts/pointinpoly/)
+* [Area of A triangle](https://blackpawn.com/texts/pointinpoly/)
