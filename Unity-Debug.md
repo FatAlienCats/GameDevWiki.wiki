@@ -13,3 +13,16 @@ Conventions for Clarity:
 2. If not needed all the time / not shipped comment it out when not using it.
 
 3. Otherwise delete debug once finished using it.
+
+
+# Gizmos
+To add shapes and lines to the scene add Gizmos into
+```OnDrawGizmos()```
+
+
+
+# Handles
+To add text to scene for debug use handles
+```
+Handles.Label(points[0], "Text");
+```
