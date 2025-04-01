@@ -1,5 +1,8 @@
 # Marketing
 
+
+
+
 What is your money shot?
 
 Store page is the most important part of your marketing
@@ -14,3 +17,4 @@ Store page is the most important part of your marketing
 * [GDC Talk - PRsuccess.gif - Get your game across in 5 secs](https://www.youtube.com/watch?v=IGC-Cdwsf30)
 * [TikTok guide for indie game devs — Top 10 tips to make the tok tik](https://olima.medium.com/tiktok-guide-for-indie-game-devs-top-10-tips-to-make-the-tok-tik-79f86dfc3deb)
 * [GDC Talk - Get Journalists to Cover Your Game: Lessons from Online Dating, Praying and No Man's Sky](https://www.youtube.com/watch?v=X3FPHVBOuks)
+* [60k Wishlists in 6 weeks: Market-led Game Design](https://www.youtube.com/watch?app=desktop&v=hcerTwZ38_4)
