@@ -10,12 +10,12 @@ Look for the feather amongst the bricks!
 
 
 ## The Key Marketing Beats that Must be used carefully!!
-1. Reveal/ Game Anouncement (Major) (This is the most important marketing beat!, it can be the biggest in the marketing plan)
-2. Gameplay Trailers (Minor)- important but a smaller impact good for showcases if arent ready to have your demo or release date trailers
-3. Beta (Minor) - Great way to test your demo before it is live plus good small marketing beat.
-4. Demo (Major) - HUGE- Can be the turning point good or bad for a game. A great demo, 30min-1hr will get you a tonne of wishlists!
-5. Release date (Minor) - Important and good for ramping up to release. Just make sure you are confident you can met the date set (as in have the game finished before this trailer is released)
-6. Release (Major) - Biggest of them all (except maybe reveal lol) huge marketing push needed.
+**1. Reveal/ Game Anouncement (Major)** (This is the most important marketing beat!, it can be the biggest in the marketing plan)
+**2. Gameplay Trailers (Minor)**- important but a smaller impact good for showcases if arent ready to have your demo or release date trailers
+**3. Beta (Minor) **- Great way to test your demo before it is live plus good small marketing beat.
+**4. Demo (Major)** - HUGE- Can be the turning point good or bad for a game. A great demo, 30min-1hr will get you a tonne of wishlists!
+**5. Release date (Minor) **- Important and good for ramping up to release. Just make sure you are confident you can met the date set (as in have the game finished before this trailer is released)
+**6. Release (Major) **- Biggest of them all (except maybe reveal lol) huge marketing push needed.
 
 ## Where do indies get there visibility ? 
 Store page is the most important part of your marketing
