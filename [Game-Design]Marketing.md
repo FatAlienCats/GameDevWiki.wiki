@@ -4,7 +4,10 @@ Visibility as an equation is a combination of who you know and how much value yo
 
 ## Feather Amounst the Bricks
 We are looking for the feather amongst the bricks… The feather being the game that with minimal marketing effort flies off to skies… Whilst trying to avoid the bricks,
-… which no matter how much effort we put in always come crashing to the ground. 
+… which no matter how much effort we put in always come crashing to the ground.
+Look for the feather amongst the bricks!
+![image](https://github.com/user-attachments/assets/5b22081a-b3e1-4a5e-afde-db86611988fd)
+
 
 ## The Key Marketing Beats that Must be used carefully!!
 1. Reveal/ Game Anouncement (Major) (This is the most important marketing beat!, it can be the biggest in the marketing plan)
