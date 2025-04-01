@@ -17,10 +17,6 @@ Look for the feather amongst the bricks!
 5. **Release date (Minor)**- Important and good for ramping up to release. Just make sure you are confident you can met the date set (as in have the game finished before this trailer is released)
 6. **Release (Major)**- Biggest of them all (except maybe reveal lol) huge marketing push needed.
 
-## Where do indies get there visibility ? 
-Store page is the most important part of your marketing
-![image](https://user-images.githubusercontent.com/125419033/235580743-a7030604-a3ab-4bc7-b37a-148c9fa79afe.png)
-
 
 # Resources
 * [How to Market a Game - Chris Zukowski](https://howtomarketagame.com/)
