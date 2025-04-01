@@ -6,9 +6,7 @@ Visibility as an equation is a combination of who you know and how much value yo
 We are looking for the feather amongst the bricks… The feather being the game that with minimal marketing effort flies off to skies… Whilst trying to avoid the bricks,
 … which no matter how much effort we put in always come crashing to the ground. 
 
-
-What is your money shot?
-
+##Where do indies get there visibility ? 
 Store page is the most important part of your marketing
 ![image](https://user-images.githubusercontent.com/125419033/235580743-a7030604-a3ab-4bc7-b37a-148c9fa79afe.png)
 
