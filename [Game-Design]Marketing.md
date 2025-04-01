@@ -9,6 +9,7 @@ Look for the feather amongst the bricks!
 ![image](https://github.com/user-attachments/assets/5b22081a-b3e1-4a5e-afde-db86611988fd)
 
 ## Market-Led Design Process
+[Full Slides of talk](https://docs.google.com/presentation/d/10Pli8dWm852UVlm8AlgrW6luSA4ssggaHcVEGLCWL0Y/edit?slide=id.g2f96bb16f2d_0_4#slide=id.g2f96bb16f2d_0_4)
 In 2 months:
 1. Create a fake-able version of game idea. 
 2. Hone the pitch of our game.
