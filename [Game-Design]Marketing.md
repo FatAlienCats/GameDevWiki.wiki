@@ -2,7 +2,9 @@
 
 Visibility as an equation is a combination of who you know and how much value you have to give. Eg influencual people to share and boost your content + how much you content is worth (excitement wise or physically paying for it)
 
-#Feather Amounst the Bricks
+## Feather Amounst the Bricks
+We are looking for the feather amongst the bricks… The feather being the game that with minimal marketing effort flies off to skies… Whilst trying to avoid the bricks,
+… which no matter how much effort we put in always come crashing to the ground. 
 
 
 What is your money shot?
