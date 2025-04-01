@@ -6,7 +6,15 @@ Visibility as an equation is a combination of who you know and how much value yo
 We are looking for the feather amongst the bricks… The feather being the game that with minimal marketing effort flies off to skies… Whilst trying to avoid the bricks,
 … which no matter how much effort we put in always come crashing to the ground. 
 
-##Where do indies get there visibility ? 
+## The Key Marketing Beats that Must be used carefully!!
+1. Reveal/ Game Anouncement (Major) (This is the most important marketing beat!, it can be the biggest in the marketing plan)
+2. Gameplay Trailers (Minor)- important but a smaller impact good for showcases if arent ready to have your demo or release date trailers
+3. Beta (Minor) - Great way to test your demo before it is live plus good small marketing beat.
+4. Demo (Major) - HUGE- Can be the turning point good or bad for a game. A great demo, 30min-1hr will get you a tonne of wishlists!
+5. Release date (Minor) - Important and good for ramping up to release. Just make sure you are confident you can met the date set (as in have the game finished before this trailer is released)
+6. Release (Major) - Biggest of them all (except maybe reveal lol) huge marketing push needed.
+
+## Where do indies get there visibility ? 
 Store page is the most important part of your marketing
 ![image](https://user-images.githubusercontent.com/125419033/235580743-a7030604-a3ab-4bc7-b37a-148c9fa79afe.png)
 
