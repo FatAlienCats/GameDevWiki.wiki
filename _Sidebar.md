@@ -10,7 +10,7 @@
 
 ***
 ## Marketing
-* [Marketing]([Game-Design]Marketing)
+* [Marketing]([Marketing]Marketing)
 * [Steam]([Marketing]Steam)
 * [TikTok]([Marketing]TikTok)
 * [Email]([Marketing]Email)
