@@ -6,7 +6,7 @@
 * [Hooks]
 * [Genres]([Game-Design]Picking-a-Genre)
 * [General Resources]([Game-Design]-General-Resources)
-* [Game Design Doc]([Game‐Design]Game Design Doc)
+* [Game Design Doc]([Game‐Design]Game-Design-Doc)
 
 ***
 ## Marketing
