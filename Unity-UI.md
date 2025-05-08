@@ -4,8 +4,4 @@
 
 # UI selected 
 
-` 
-if(EventSystem.current.currentSelectedGameObject != null){
-
-}
-`
+` if(EventSystem.current.currentSelectedGameObject != null){}`
