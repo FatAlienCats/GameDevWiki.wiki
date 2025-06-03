@@ -1,3 +1,6 @@
+# C# Key words
+https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/
+
 # Naming conventions
 
 **Generic Variable**| camelCase |
