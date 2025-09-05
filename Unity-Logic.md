@@ -33,3 +33,10 @@ public void ChangeSelectionMode(SelectionModes selectionMode)
 
 
 ```
+
+## Short Cut if statement
+Allows for short hand if statements between two values. 
+```
+Vector3 ws = boolean ? 1: 0;
+//ValueToSet = boolCheck ? trueValue : falseValue;
+```
