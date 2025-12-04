@@ -7,3 +7,5 @@
 * [Unity Recorder for Game capture](https://docs.unity3d.com/Packages/com.unity.recorder@3.0/manual/index.html)
 
 * [Reset prefab instance names to prefab](https://pastebin.com/DaiACbJU)
+
+*[FMOD Basics](https://colinvandervort.medium.com/fmod-unity-scripting-the-basics-951d58b1ca8d#50f8)
