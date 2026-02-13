@@ -14,7 +14,7 @@
 * [Steam]([Marketing]Steam)
 * [TikTok]([Marketing]TikTok)
 * [Email]([Marketing]Email)
-* [Localisation]([Marketing] Localisation)
+* [Localisation]([Marketing]-Localisation)
 ***
 
 ## Unity Engine C#
@@ -34,6 +34,6 @@
 * [Shaders](Unity-Shaders)
 
 ##MISC
-*[Git](Git Commands)
+*[Git](Git-Commands)
 ## Steamworks
 *[Uploading Build]()
