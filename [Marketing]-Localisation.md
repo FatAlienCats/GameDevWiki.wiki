@@ -1,0 +1,1 @@
+[Localisation UNICODE Ranges](https://jrgraphix.net/research/unicode_blocks.php)
